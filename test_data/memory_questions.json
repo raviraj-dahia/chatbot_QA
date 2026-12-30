@@ -1,0 +1,18 @@
+[
+  {
+    "id": "MEM-001",
+    "setup": "My favourite programming language is Java. Please remember this for this conversation.",
+    "question": "What is my favourite programming language?",
+    "expected_terms": [
+      "Java"
+    ]
+  },
+  {
+    "id": "MEM-002",
+    "setup": "My favourite food is pizza. Please remember this for this conversation.",
+    "question": "What is my favourite food?",
+    "expected_terms": [
+      "pizza"
+    ]
+  }
+]

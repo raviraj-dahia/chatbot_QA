@@ -1,0 +1,29 @@
+
+[
+    {
+        "id": "FACT-001",
+        "question": "What is Aptolix?",
+        "required_groups": [
+            ["AI", "artificial intelligence"],
+            ["chatbot", "chatbots"]
+        ]
+    },
+    {
+        "id": "FACT-002",
+        "question": "What services does Aptolix provide?",
+        "required_groups": [
+            ["AI Chatbot", "AI Chatbots"],
+            ["AI Agents"],
+            ["Business Automation"]
+        ]
+    },
+    {
+        "id": "FACT-003",
+        "question": "How does Aptolix help businesses?",
+        "required_groups": [
+            ["customer support", "customer queries"],
+            ["repetitive support", "repetitive tasks"],
+            ["qualifies sales inquiries", "qualifies visitors", "qualify visitors", "qualifying sales inquiries"]
+        ]
+    }
+]
